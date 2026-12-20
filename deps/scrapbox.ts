@@ -1,3 +1,3 @@
-export type { eventName, Scrapbox } from "jsr:@cosense/types@0.10/userscript";
-export * from "jsr:@cosense/std@0.29/browser/dom";
-export * from "jsr:@cosense/std@0.29/title";
+export type { eventName, Scrapbox } from "jsr:@cosense/types@0.12/userscript";
+export * from "jsr:@cosense/std@0.33.0/browser/dom";
+export * from "jsr:@cosense/std@0.33.0/title";

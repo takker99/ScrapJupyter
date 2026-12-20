@@ -1,130 +1,103 @@
 {
-  "version": "4",
+  "version": "5",
   "specifiers": {
-    "jsr:@core/unknownutil@4": "4.3.0",
-    "jsr:@cosense/std@0.29": "0.29.1",
-    "jsr:@cosense/types@0.10": "0.10.1",
-    "jsr:@luca/esbuild-deno-loader@0.10": "0.10.3",
-    "jsr:@luca/esbuild-deno-loader@0.11": "0.11.0",
-    "jsr:@progfay/scrapbox-parser@9": "9.1.5",
-    "jsr:@std/assert@1": "1.0.6",
-    "jsr:@std/assert@^1.0.6": "1.0.6",
-    "jsr:@std/assert@~0.213.1": "0.213.1",
-    "jsr:@std/async@1": "1.0.8",
-    "jsr:@std/bytes@^1.0.2": "1.0.3",
-    "jsr:@std/encoding@0.213": "0.213.1",
-    "jsr:@std/encoding@^1.0.5": "1.0.5",
-    "jsr:@std/fs@^1.0.4": "1.0.4",
-    "jsr:@std/internal@^1.0.4": "1.0.4",
-    "jsr:@std/json@~0.213.1": "0.213.1",
-    "jsr:@std/jsonc@0.213": "0.213.1",
-    "jsr:@std/path@0.213": "0.213.1",
-    "jsr:@std/path@1": "1.0.6",
-    "jsr:@std/path@^1.0.6": "1.0.6",
-    "jsr:@std/regexp@1": "1.0.0",
-    "jsr:@std/semver@1": "1.0.3",
-    "jsr:@std/testing@1": "1.0.3",
+    "jsr:@core/iterutil@0.9": "0.9.0",
+    "jsr:@core/unknownutil@^4.3.0": "4.3.0",
+    "jsr:@cosense/std@0.33.0": "0.33.0",
+    "jsr:@cosense/types@0.12": "0.12.0",
+    "jsr:@luca/esbuild-deno-loader@0.11": "0.11.1",
+    "jsr:@progfay/scrapbox-parser@9": "9.2.0",
+    "jsr:@std/assert@1": "1.0.19",
+    "jsr:@std/assert@^1.0.19": "1.0.19",
+    "jsr:@std/async@^1.5.1": "1.5.1",
+    "jsr:@std/bytes@^1.0.2": "1.0.6",
+    "jsr:@std/encoding@^1.0.5": "1.0.11",
+    "jsr:@std/fs@^1.0.24": "1.0.24",
+    "jsr:@std/internal@^1.0.12": "1.0.14",
+    "jsr:@std/internal@^1.0.14": "1.0.14",
+    "jsr:@std/path@1": "1.1.6",
+    "jsr:@std/path@^1.0.6": "1.1.6",
+    "jsr:@std/path@^1.1.5": "1.1.6",
+    "jsr:@std/path@^1.1.6": "1.1.6",
+    "jsr:@std/regexp@1": "1.0.2",
+    "jsr:@std/semver@1": "1.0.8",
+    "jsr:@std/testing@1": "1.0.21",
     "jsr:@takker/esbuild-wasm-no-blob@0.24": "0.24.0",
-    "jsr:@takker/esbuild-wasm-no-blob@0.24.0": "0.24.0",
-    "npm:option-t@50": "50.0.0",
-    "npm:urlpattern-polyfill@10": "10.0.0"
+    "npm:option-t@51": "51.1.1"
   },
   "jsr": {
+    "@core/iterutil@0.9.0": {
+      "integrity": "29a4ba1af8e79c2d63d96df4948bb995afb5256568401711ae97a1ef06cc67a8"
+    },
     "@core/unknownutil@4.3.0": {
       "integrity": "538a3687ffa81028e91d148818047df219663d0da671d906cecd165581ae55cc"
     },
-    "@cosense/std@0.29.1": {
-      "integrity": "797c393fe9874079d42b18055c0c1b754e1d771f29c0dd2d21f9d8530b618ae6",
+    "@cosense/std@0.33.0": {
+      "integrity": "897f725dd4930b6a1b5e0c8cb9a84ff887814ced1b27d3c9caf7d38e3786512c",
       "dependencies": [
+        "jsr:@core/iterutil",
         "jsr:@core/unknownutil",
         "jsr:@cosense/types",
         "jsr:@std/async"
       ]
     },
-    "@cosense/types@0.10.1": {
-      "integrity": "13d2488a02c7b0b035a265bc3299affbdab1ea5b607516379685965cd37b2058"
+    "@cosense/types@0.12.0": {
+      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
     },
-    "@luca/esbuild-deno-loader@0.10.3": {
-      "integrity": "32fc93f7e7f78060234fd5929a740668aab1c742b808c6048b57f9aaea514921",
-      "dependencies": [
-        "jsr:@std/encoding@0.213",
-        "jsr:@std/jsonc",
-        "jsr:@std/path@0.213"
-      ]
-    },
-    "@luca/esbuild-deno-loader@0.11.0": {
-      "integrity": "c05a989aa7c4ee6992a27be5f15cfc5be12834cab7ff84cabb47313737c51a2c",
+    "@luca/esbuild-deno-loader@0.11.1": {
+      "integrity": "dc020d16d75b591f679f6b9288b10f38bdb4f24345edb2f5732affa1d9885267",
       "dependencies": [
         "jsr:@std/bytes",
-        "jsr:@std/encoding@^1.0.5",
+        "jsr:@std/encoding",
         "jsr:@std/path@^1.0.6"
       ]
     },
-    "@progfay/scrapbox-parser@9.1.5": {
-      "integrity": "729a086b6675dd4a216875757c918c6bbea329d6e35e410516a16bbd6c468369"
+    "@progfay/scrapbox-parser@9.2.0": {
+      "integrity": "82ebb95e72dd0ea44547fd48e2bcb479fd2275fc26c4515598f742e5aaf6e0e5"
     },
-    "@std/assert@0.213.1": {
-      "integrity": "24c28178b30c8e0782c18e8e94ea72b16282207569cdd10ffb9d1d26f2edebfe"
-    },
-    "@std/assert@1.0.6": {
-      "integrity": "1904c05806a25d94fe791d6d883b685c9e2dcd60e4f9fc30f4fc5cf010c72207",
+    "@std/assert@1.0.19": {
+      "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
       "dependencies": [
-        "jsr:@std/internal"
+        "jsr:@std/internal@^1.0.12"
       ]
     },
-    "@std/async@1.0.8": {
-      "integrity": "c057c5211a0f1d12e7dcd111ab430091301b8d64b4250052a79d277383bc3ba7"
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86"
     },
-    "@std/bytes@1.0.3": {
-      "integrity": "e5d5b9e685966314e4edb4be60dfc4bd7624a075bfd4ec8109252b4320f76452"
+    "@std/bytes@1.0.6": {
+      "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
     },
-    "@std/encoding@0.213.1": {
-      "integrity": "fcbb6928713dde941a18ca5db88ca1544d0755ec8fb20fe61e2dc8144b390c62"
+    "@std/encoding@1.0.11": {
+      "integrity": "e7cef2f0b3153bccc17431e7c864a1de03a4b6d9647389c43e08aaa775d37385"
     },
-    "@std/encoding@1.0.5": {
-      "integrity": "ecf363d4fc25bd85bd915ff6733a7e79b67e0e7806334af15f4645c569fefc04"
-    },
-    "@std/fs@1.0.4": {
-      "integrity": "2907d32d8d1d9e540588fd5fe0ec21ee638134bd51df327ad4e443aaef07123c",
+    "@std/fs@1.0.24": {
+      "integrity": "f3061b45b81673a2bece689da041df32d174be064c89eb6397fb5718d3fb7877",
       "dependencies": [
-        "jsr:@std/path@^1.0.6"
+        "jsr:@std/path@^1.1.5"
       ]
     },
-    "@std/internal@1.0.4": {
-      "integrity": "62e8e4911527e5e4f307741a795c0b0a9e6958d0b3790716ae71ce085f755422"
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
     },
-    "@std/json@0.213.1": {
-      "integrity": "f572b1de605d07c4a5602445dac54bfc51b1fb87a3710a17aed2608bfca54e68"
-    },
-    "@std/jsonc@0.213.1": {
-      "integrity": "5578f21aa583b7eb7317eed077ffcde47b294f1056bdbb9aacec407758637bfe",
+    "@std/path@1.1.6": {
+      "integrity": "c68485c2a4dfbb5ae3cc74fae4e8c4e5d874cf8a8ed12927917235c758b46cbe",
       "dependencies": [
-        "jsr:@std/assert@~0.213.1",
-        "jsr:@std/json"
+        "jsr:@std/internal@^1.0.14"
       ]
     },
-    "@std/path@0.213.1": {
-      "integrity": "f187bf278a172752e02fcbacf6bd78a335ed320d080a7ed3a5a59c3e88abc673",
+    "@std/regexp@1.0.2": {
+      "integrity": "7493d47c077cfdb023e41a0b44fd608d87fe5b36fc3dc614261afc0f1452aabf"
+    },
+    "@std/semver@1.0.8": {
+      "integrity": "dc830e8b8b6a380c895d53fbfd1258dc253704ca57bbe1629ac65fd7830179b7"
+    },
+    "@std/testing@1.0.21": {
+      "integrity": "a0d14b2519005242821565091127c7d6fa96ca1b330e84e9249afcd602ee764f",
       "dependencies": [
-        "jsr:@std/assert@~0.213.1"
-      ]
-    },
-    "@std/path@1.0.6": {
-      "integrity": "ab2c55f902b380cf28e0eec501b4906e4c1960d13f00e11cfbcd21de15f18fed"
-    },
-    "@std/regexp@1.0.0": {
-      "integrity": "158628d134c49a0858afe05017c4666f5f73d3a56602c346549ca42f3fab244a"
-    },
-    "@std/semver@1.0.3": {
-      "integrity": "7c139c6076a080eeaa4252c78b95ca5302818d7eafab0470d34cafd9930c13c8"
-    },
-    "@std/testing@1.0.3": {
-      "integrity": "f98c2bee53860a5916727d7e7d3abe920dd6f9edace022e2d059f00d05c2cf42",
-      "dependencies": [
-        "jsr:@std/assert@^1.0.6",
+        "jsr:@std/assert@^1.0.19",
         "jsr:@std/fs",
-        "jsr:@std/internal",
-        "jsr:@std/path@^1.0.6"
+        "jsr:@std/internal@^1.0.14",
+        "jsr:@std/path@^1.1.6"
       ]
     },
     "@takker/esbuild-wasm-no-blob@0.24.0": {
@@ -132,35 +105,15 @@
     }
   },
   "npm": {
-    "option-t@50.0.0": {
-      "integrity": "sha512-zHw9Et+SfAx3Xtl9LagyAjyyzC3pNONEinTAOmZN2IKL0dYa6dthjzwuSRueJ2gLkaTiinQjRDGo/1mKSl70hg=="
-    },
-    "urlpattern-polyfill@10.0.0": {
-      "integrity": "sha512-H/A06tKD7sS1O1X2SshBVeA5FLycRpjqiBeqGKmBwBDBy28EnRjORxTNe269KSSr5un5qyWi1iL61wLxpd+ZOg=="
+    "option-t@51.1.1": {
+      "integrity": "sha512-Ww13j9NVqnGpxsaSr1y0o35Xq1WcopAeJkAbk9DWlKRBgFKYLuJwEU1GzWUtkhBhRQY0st5kfdtT02JO6YqEEw=="
     }
   },
-  "redirects": {
-    "https://esm.sh/urlpattern-polyfill@10": "https://esm.sh/urlpattern-polyfill@10.0.0",
-    "https://esm.sh/urlpattern-polyfill@10?no-check": "https://esm.sh/urlpattern-polyfill@10.0.0?no-check"
-  },
   "remote": {
-    "https://esm.sh/urlpattern-polyfill@10.0.0": "0ce4f50fdc654ad20a87343589d23f97800106cb3fcae4965dc4005c461e126d",
-    "https://esm.sh/urlpattern-polyfill@10.0.0?no-check": "0ce4f50fdc654ad20a87343589d23f97800106cb3fcae4965dc4005c461e126d",
-    "https://esm.sh/v135/urlpattern-polyfill@10.0.0/denonext/urlpattern-polyfill.mjs": "b4c1376bf78453a21c3b41e54a26c73a2d0d273ea79826b0c9ac3acf6b8f33a4",
-    "https://esm.sh/v135/urlpattern-polyfill@10.0.0/denonext/urlpattern.js": "e3bc87a3be6e6a707c1c173ff20951ef2839a5ef7b7d385b608d3f2a8bbfd167",
+    "https://esm.sh/urlpattern-polyfill@10.0.0/denonext/urlpattern-polyfill.mjs": "c369fb7a3eb322eeffc84c3f190e941434e1c030a817b613bdd33e0c92a6a24d",
+    "https://esm.sh/urlpattern-polyfill@10.0.0/denonext/urlpattern.mjs": "c77f0ad40d7b30899711bb508026cd0b98d3b436e7852bb718b72efcd2412382",
+    "https://esm.sh/urlpattern-polyfill@10.0.0?no-check": "eff1a55a979dc808a304bbac05398940961bd8f67a760f343bd8fa3dffe05e75",
     "https://raw.githubusercontent.com/takker99/deno-async-throttle/0.2.0/mod.ts": "43d25fb30a25959ee93decb16710c41aad17dd328f96573b2621f8aebd8d83fd",
-    "https://raw.githubusercontent.com/takker99/deno-async-throttle/0.2.0/sleep.ts": "f5f8fd4dd3e4048061326a704e2888f74c4e3fbb1127a775e7360cf566ca3906",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.23.0/common.ts": "cc5da746a610bac9a958b263894314e15458cadfffee3e92ad2b9f59d0ead49e",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.23.0/mod.ts": "be014901d8a66b2fbb5b8ff5304953520fc466db935958bd7f317caefd80b9d0",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.23.0/stdio_protocol.ts": "7f41e8fc04649d84d055889e2b4b0d55b0372d85e608ffe6b8620ccccb9764d0",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.23.0/types.ts": "d8706beb586cf416545aeb492f9ba5cca5e6c3bf894caabf754e408aa9d6a2b6",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.23.0/version.ts": "85c58b6210e39222a81253273e15bcc76ccc3fe162fc2d888f2b1fe2fddd3a4e",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/common.ts": "9cd2d4babcfd7deb7d323ceba76e986047847da2d4d471ef328ad69f4c0018dd",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/mod.ts": "ce0d3cd2cbbf76f033bac44010416b493a583bc5f21e1cb6a99b9f8ef50046c3",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/stdio_protocol.ts": "63dc508a3167e111934dd6056017526c72041e2b867682843536e3b566e60354",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/types.ts": "c7cb8b3d9130161ce9482b9b1e0a7f200d80ca5354d633756242b8df1dd18aa4",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/vendor/wasm_exec.js": "9818f5e3984a3709aef718c26964d0734749a16f8acd9a0a196fb720e208dc6d",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/version.ts": "d33ec6b8db18ea88df4956015bae98bc8e1eab98a630e3bbd0ea60c1e5ad9e91",
-    "https://raw.githubusercontent.com/takker99/esbuild-wasm-no-blob/0.24.0/worker.ts": "02f9cf3912ddfdc953e21cdf765fac952197a5dd70f0562115f6e0934857a536"
+    "https://raw.githubusercontent.com/takker99/deno-async-throttle/0.2.0/sleep.ts": "f5f8fd4dd3e4048061326a704e2888f74c4e3fbb1127a775e7360cf566ca3906"
   }
 }

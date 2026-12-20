@@ -1,4 +1,10 @@
 {
+  // deps/*.ts keep inline specifiers so deno-udd can update them
+  "lint": {
+    "rules": {
+      "exclude": ["no-import-prefix"]
+    }
+  },
   "tasks": {
     "fix": "deno fmt && deno lint --fix && deno check --remote **/*.ts && deno test --allow-read=./ --doc --parallel --shuffle",
     "check": "deno fmt --check && deno lint && deno check --remote **/*.ts && deno test --allow-read=./ --doc --parallel --shuffle",

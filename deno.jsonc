@@ -1,4 +1,7 @@
 {
+  "compilerOptions": {
+    "skipLibCheck": true
+  },
   // deps/*.ts keep inline specifiers so deno-udd can update them
   "lint": {
     "rules": {
